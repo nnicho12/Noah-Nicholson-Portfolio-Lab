@@ -67,14 +67,12 @@ This was a test for a sliding fit with only SLA. I ran into an issue with this b
 <img width="600" height="600" alt="Screenshot 2026-11-30 164824" src="https://github.com/user-attachments/assets/c2a7727e-da26-42ec-a258-c63ab52788a8" />
 <img width="1198" height="734" alt="Screenshot 2026-11-30 164829" src="https://github.com/user-attachments/assets/da9ca249-5ac9-4635-8371-94dd7788d417" />
 
-<img width="1152" height="752" alt="Screenshot 2026-11-30 164837" src="https://github.com/user-attachments/assets/fc5ba5b9-fc2f-4301-9d68-27319887beb7" />
 <img width="600" height="600" alt="Screenshot 2026-11-30 164833" src="https://github.com/user-attachments/assets/c3680b61-f178-4a6d-86d9-73e593d3ff19" />
-
-
+<img width="1152" height="752" alt="Screenshot 2026-11-30 164837" src="https://github.com/user-attachments/assets/fc5ba5b9-fc2f-4301-9d68-27319887beb7" />
 
 One topic that came up a lot on these were the idea of temperature effecting the properties of the materials. To address this, I made modifications to improve the stability under heat. First, I made the infill in the PLA center rotator Gyroid. This infill created the most structural stability while having maximum free space to all for heat to dissipate. Additionally I added hollow flanges to reduce the conduction of heat on the edge of the model.
 
-## Refinment
+## Refinement
 
 <img width="500" height="700" alt="Screenshot 2026-11-24 120126" src="https://github.com/user-attachments/assets/fb933b15-8f04-4081-b316-0a5bec179b76" />
 
