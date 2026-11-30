@@ -61,8 +61,16 @@ This was a test for a sliding fit with only SLA. I ran into an issue with this b
 ## Part 2
 
 ## Worksheet
+<img width="1194" height="1410" alt="Screenshot 2026-11-30 164811" src="https://github.com/user-attachments/assets/20ff4068-7d87-4d07-af43-20e024b2710d" />
+<img width="1190" height="740" alt="Screenshot 2026-11-30 164817" src="https://github.com/user-attachments/assets/9d0c712b-ff64-48df-8106-25110ca45364" />
 
-[View or download the worksheet](FPWorksheet.pdf)
+<img width="1140" height="1202" alt="Screenshot 2026-11-30 164824" src="https://github.com/user-attachments/assets/c2a7727e-da26-42ec-a258-c63ab52788a8" />
+<img width="1198" height="734" alt="Screenshot 2026-11-30 164829" src="https://github.com/user-attachments/assets/da9ca249-5ac9-4635-8371-94dd7788d417" />
+
+<img width="1152" height="752" alt="Screenshot 2026-11-30 164837" src="https://github.com/user-attachments/assets/fc5ba5b9-fc2f-4301-9d68-27319887beb7" />
+<img width="1194" height="1304" alt="Screenshot 2026-11-30 164833" src="https://github.com/user-attachments/assets/c3680b61-f178-4a6d-86d9-73e593d3ff19" />
+
+
 
 One topic that came up a lot on these were the idea of temperature effecting the properties of the materials. To address this, I made modifications to improve the stability under heat. First, I made the infill in the PLA center rotator Gyroid. This infill created the most structural stability while having maximum free space to all for heat to dissipate. Additionally I added hollow flanges to reduce the conduction of heat on the edge of the model.
 
