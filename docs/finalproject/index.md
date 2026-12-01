@@ -89,6 +89,22 @@ My solution to this problem was to reprint but use a smaller prong size. Additio
 
 ## Documentation
 
+<img width="1014" height="526" alt="Screenshot 2026-11-30 191135" src="https://github.com/user-attachments/assets/edd2813a-358a-436d-b671-32d63ed7bacf" />
+
+These are the parts that will be used along with the holder holder that will be used as well.
+
+<img width="1010" height="540" alt="Screenshot 2026-11-30 191150" src="https://github.com/user-attachments/assets/0f0a2605-cc93-49b9-83b0-d9b0b4241f02" />
+
+Place the center pieces into the matching exterior piece of the heat shield, make sure that the pieces are sat as centered as possible to make the phone holder fitting easier. However the pieces will slide to fit accordingly if they are slightly off centered
+
+<img width="1020" height="790" alt="Screenshot 2026-11-30 191158" src="https://github.com/user-attachments/assets/8703d0b5-7917-4595-a138-bc54b3f20fc5" />
+
+Place one end of the heat shield onto the phone holder by the none rotating piece of the phone holder. Makes sure that the heat shield's center and exterior piece are still slide fit together correctly.
+
+<img width="1030" height="676" alt="Screenshot 2026-11-30 191210" src="https://github.com/user-attachments/assets/276d00d1-12ac-41e6-9856-42d0a20e8ab7" />
+
+Then finally, place the opposing side of the heat shield onto the phone mount, make sure that the prongs are fit into both receiving ends of the opposing side of the heat shield.
+
 <img width="500" height="750" alt="Screenshot 2026-11-24 120056" src="https://github.com/user-attachments/assets/337e965c-dd73-4d57-bc2a-bdf6ea920655" />
 
 This is the final product fully assembled with the phone holder in place.
