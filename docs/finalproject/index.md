@@ -113,6 +113,10 @@ This is the final product fully assembled with the phone holder in place.
 
 This is the final product with the phone in place inside the phone holder.
 
+## Presentation Preparation
+
+<img width="950" height="500" alt="Screenshot 2026-11-30 193737" src="https://github.com/user-attachments/assets/63f7094a-4432-4bc9-a39b-fb800a99a1df" />
+
 ## Resources
 [GeeksForGeeks](https://www.geeksforgeeks.org/software-engineering/software-engineering-spiral-model/)
 [BirdView](https://birdviewpsa.com/blog/upward-spiral-spiral-project-management-method/)
