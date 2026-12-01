@@ -119,6 +119,12 @@ This is the final product with the phone in place inside the phone holder.
 
 ## CAD Files
 
+Assembly: [Final Assembly](FPAssm1.SLDASM)
+Center Piece Bottom: [Center Piece Bottom](FPCenterBottom3.SLDPRT)
+Center Piece Top: [Center Piece Top](FPCenterTop3.SLDPRT)
+Exterior Right: [Exterior Right](FPRight3.SLDPRT)
+Exterior Left: [Exterior Left](FPLeft3.SLDPRT)
+
 ## Resources
 [GeeksForGeeks](https://www.geeksforgeeks.org/software-engineering/software-engineering-spiral-model/)
 [BirdView](https://birdviewpsa.com/blog/upward-spiral-spiral-project-management-method/)
